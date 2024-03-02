@@ -1,4 +1,3 @@
-# The ELEPHANT IN THE ROOM
 (Project Gladiolus）
 
 ## Architecture
